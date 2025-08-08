@@ -1,0 +1,1 @@
+public sealed class StringEventListener : GameEventListener<string, StringEvent> { }
